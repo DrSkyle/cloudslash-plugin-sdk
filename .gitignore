@@ -1,0 +1,13 @@
+# Binaries
+bin/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# OS & Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
